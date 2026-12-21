@@ -2,7 +2,7 @@
 
 **简体中文** · [English](TOOLS.en.md)
 
-**120 个工具 · 16 个分类 · 整理于 2026-10-19**
+**121 个工具 · 16 个分类 · 整理于 2026-12-21**
 
 [访问探兔](https://www.navtool.cn/) · [返回 README](README.md) · [JSON 数据](data/tools.json)
 
@@ -160,6 +160,7 @@
 | [Twelve Labs](https://www.navtool.cn/tool/1949.html) | 为应用接入视频搜索、理解与分析 | [访问](https://www.twelvelabs.io) |
 | [万兴喵影](https://www.navtool.cn/tool/1796.html) | 进行视频剪辑与内容制作 | [访问](https://miao.wondershare.cn) |
 | [开拍](https://www.navtool.cn/tool/1596.html) | 辅助短视频创作与内容处理 | [访问](https://www.kaipai.com) |
+| Maestro · — | 从简报制作带旁白和字幕的视频，可按原任务 ID 查回成片（需登录，按量计费） | [访问](https://studio.acedata.cloud/maestro) |
 
 [在探兔发现更多同类工具 →](https://www.navtool.cn/tools/ai_video_tools)
 

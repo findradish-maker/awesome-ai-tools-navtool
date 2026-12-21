@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.navtool.cn/"><img src="images/badges/website.svg" height="26" alt="navtool.cn"></a>
-  <a href="#directory"><img src="images/badges/tools.svg" height="26" alt="120 AI Tools"></a>
+  <a href="#directory"><img src="images/badges/tools.svg" height="26" alt="121 AI Tools"></a>
   <br>
   <a href="#directory"><img src="images/badges/categories.svg" height="26" alt="16 Categories"></a>
   <a href="LICENSE"><img src="images/badges/license.svg" height="26" alt="CC BY 4.0"></a>
@@ -32,9 +32,9 @@
 
 **Start with the job you want to get done.**
 
-A curated AI tools collection by [NavTool AI (探兔AI导航)](https://www.navtool.cn/) for developers, designers, creators, and everyday work. Every entry has a short description, a Chinese overview on NavTool, and a direct product or project link.
+A curated AI tools collection by [NavTool AI (探兔AI导航)](https://www.navtool.cn/) for developers, designers, creators, and everyday work. Entries include a short description and a direct product or project link. A NavTool overview is linked when available.
 
-**120 curated tools · 16 categories · Updated October 19, 2026**
+**121 curated tools · 16 categories · Updated December 21, 2026**
 
 ---
 
@@ -76,7 +76,7 @@ Jump to a category below. Counts refer to the curated entries in this repository
 | --- | --- | --- | --- |
 | [Chat](#tools-chat) <sub>8</sub> | [Images](#tools-image) <sub>8</sub> | [Writing](#tools-writing) <sub>6</sub> | [Search](#tools-search) <sub>8</sub> |
 | [Coding](#tools-coding) <sub>10</sub> | [Design](#tools-design) <sub>8</sub> | [Slides](#tools-slides) <sub>6</sub> | [Documents](#tools-documents) <sub>8</sub> |
-| [Agents & RAG](#tools-agents) <sub>8</sub> | [Video](#tools-video) <sub>8</sub> | [Mind Maps](#tools-mindmap) <sub>6</sub> | [Translation](#tools-translation) <sub>6</sub> |
+| [Agents & RAG](#tools-agents) <sub>8</sub> | [Video](#tools-video) <sub>9</sub> | [Mind Maps](#tools-mindmap) <sub>6</sub> | [Translation](#tools-translation) <sub>6</sub> |
 | [Local AI](#tools-local-ai) <sub>8</sub> | [Audio](#tools-audio) <sub>10</sub> | [Meetings](#tools-meetings) <sub>6</sub> | [Learning](#tools-learning) <sub>6</sub> |
 
 <details>
@@ -248,7 +248,7 @@ Find tools for interfaces, branding, diagrams, and 3D concepts.
 
 <a id="tools-video"></a>
 
-### 09. AI Video & Tutorials <sub>(8)</sub>
+### 09. AI Video & Tutorials <sub>(9)</sub>
 
 Create visual content, record tutorials, or add video understanding to an application.
 
@@ -262,6 +262,7 @@ Create visual content, record tutorials, or add video understanding to an applic
 | [Twelve Labs](https://www.navtool.cn/tool/1949.html) | Add video search, understanding, and analysis to applications. | [Visit](https://www.twelvelabs.io) |
 | [Wondershare Filmora](https://www.navtool.cn/tool/1796.html) | Edit videos and produce visual content. | [Visit](https://miao.wondershare.cn) |
 | [Kaipai](https://www.navtool.cn/tool/1596.html) | Get assistance creating and editing short-form videos. | [Visit](https://www.kaipai.com) |
+| Maestro (—) | Turn a brief into a narrated, captioned video and retrieve it by task ID. Sign-in and usage charges apply. | [Visit](https://studio.acedata.cloud/maestro) |
 
 [More related tools on NavTool →](https://www.navtool.cn/tools/ai_video_tools) · [Back to categories ↑](#directory)
 
@@ -430,7 +431,7 @@ NavTool provides Chinese descriptions and product links to help readers explore 
 <details>
 <summary><strong>Do the English and Chinese editions cover the same tools?</strong></summary>
 
-Yes. Both contain the same 120 tools, 16 categories, and destinations. Descriptions, navigation, and illustrations are translated. The NavTool website and its overview pages are primarily in Chinese.
+Yes. Both contain the same 121 tools, 16 categories, and destinations. Descriptions, navigation, and illustrations are translated. The NavTool website and its overview pages are primarily in Chinese.
 
 </details>
 

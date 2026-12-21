@@ -10,11 +10,11 @@
 
 中文简介可以直接使用：
 
-> Awesome AI Tools · 探兔AI导航，中文 AI 工具精选。收录 120 个工具、16 个分类，覆盖 AI 对话、编程、Agent、绘画、视频、办公与学习，配中文介绍和在线导航。navtool.cn
+> Awesome AI Tools · 探兔AI导航，中文 AI 工具精选。收录 121 个工具、16 个分类，覆盖 AI 对话、编程、Agent、绘画、视频、办公与学习，配中文介绍和在线导航。navtool.cn
 
 英文简介可用于 GitHub 的 About 字段，兼顾英文关键词检索：
 
-> Curated AI tools for coding, agents, RAG, local LLMs, image generation, video and productivity. 120 tools, 16 categories, Chinese & English. Explore more at navtool.cn.
+> Curated AI tools for coding, agents, RAG, local LLMs, image generation, video and productivity. 121 tools, 16 categories, Chinese & English. Explore more at navtool.cn.
 
 Website 填写：`https://www.navtool.cn/`
 
@@ -44,7 +44,7 @@ gh repo create awesome-ai-tools-navtool --public --source=. --remote=origin --pu
 ## 发布后检查
 
 - 仓库首页能显示 README、封面、分类概览、访问横幅及折叠区内的开发者地图。
-- 默认显示中文，English 链接能切换到包含相同 120 个工具的英文版。
+- 默认显示中文，English 链接能切换到包含相同 121 个工具的英文版。
 - `TOOLS.md` 与 `data/tools.json` 均可打开。
 - `images/` 下的图片位于仓库内，README 没有依赖本机路径。
 - Issues 页面能选择推荐工具、修正信息两个模板。

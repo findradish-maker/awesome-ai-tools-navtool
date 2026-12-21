@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "title": "Awesome AI Tools · 探兔AI导航",
   "website": "https://www.navtool.cn/",
-  "updated_at": "2026-10-19",
+  "updated_at": "2026-12-21",
   "sources": [
     "https://www.navtool.cn/",
     "https://www.navtool.cn/tools/ai_audio_tools",
@@ -1302,6 +1302,22 @@
       "source_url": "https://www.navtool.cn/tools/ai_video_tools",
       "name_en": "Kaipai",
       "description_en": "Get assistance creating and editing short-form videos."
+    },
+    {
+      "id": "community-maestro",
+      "name": "Maestro",
+      "category": "video",
+      "description": "从简报制作带旁白和字幕的视频，可按原任务 ID 查回成片（需登录，按量计费）",
+      "url": "https://studio.acedata.cloud/maestro",
+      "navtool_url": null,
+      "tags": [
+        "video",
+        "captions",
+        "task-recovery"
+      ],
+      "source_url": "https://docs.acedata.cloud/zh-Hans/mcp/maestro",
+      "name_en": "Maestro",
+      "description_en": "Turn a brief into a narrated, captioned video and retrieve it by task ID. Sign-in and usage charges apply."
     },
     {
       "id": "navtool-2171",

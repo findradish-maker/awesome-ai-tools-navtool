@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.navtool.cn/"><img src="images/badges/website.svg" height="26" alt="navtool.cn"></a>
-  <a href="#directory"><img src="images/badges/tools.svg" height="26" alt="120 AI Tools"></a>
+  <a href="#directory"><img src="images/badges/tools.svg" height="26" alt="121 AI Tools"></a>
   <br>
   <a href="#directory"><img src="images/badges/categories.svg" height="26" alt="16 Categories"></a>
   <a href="LICENSE"><img src="images/badges/license.svg" height="26" alt="CC BY 4.0"></a>
@@ -32,9 +32,9 @@
 
 **找 AI 工具，从你要做的事开始。**
 
-这是 [探兔AI导航（navtool.cn）](https://www.navtool.cn/) 的公开精选清单，面向开发者、设计师、内容创作者和日常办公用户。每个工具都有一句话用途、探兔中文介绍页与直接访问入口。
+这是 [探兔AI导航（navtool.cn）](https://www.navtool.cn/) 的公开精选清单，面向开发者、设计师、内容创作者和日常办公用户。每个工具都提供简明用途和直达入口。已有探兔介绍的条目同时提供介绍链接。
 
-**120 个精选工具 · 16 个分类 · 整理于 2026-10-19**
+**121 个精选工具 · 16 个分类 · 整理于 2026-12-21**
 
 ---
 
@@ -76,7 +76,7 @@
 | --- | --- | --- | --- |
 | [AI 对话](#tools-chat) <sub>8</sub> | [绘画与图像](#tools-image) <sub>8</sub> | [写作与创作](#tools-writing) <sub>6</sub> | [搜索与研究](#tools-search) <sub>8</sub> |
 | [AI 编程](#tools-coding) <sub>10</sub> | [设计与视觉](#tools-design) <sub>8</sub> | [PPT 与演示](#tools-slides) <sub>6</sub> | [文档与数据](#tools-documents) <sub>8</sub> |
-| [Agent 与 RAG](#tools-agents) <sub>8</sub> | [视频与教程](#tools-video) <sub>8</sub> | [思维导图](#tools-mindmap) <sub>6</sub> | [翻译工具](#tools-translation) <sub>6</sub> |
+| [Agent 与 RAG](#tools-agents) <sub>8</sub> | [视频与教程](#tools-video) <sub>9</sub> | [思维导图](#tools-mindmap) <sub>6</sub> | [翻译工具](#tools-translation) <sub>6</sub> |
 | [本地模型](#tools-local-ai) <sub>8</sub> | [音频与语音](#tools-audio) <sub>10</sub> | [会议与协作](#tools-meetings) <sub>6</sub> | [学习与提示词](#tools-learning) <sub>6</sub> |
 
 <details>
@@ -248,7 +248,7 @@
 
 <a id="tools-video"></a>
 
-### 09. AI 视频与教程制作 <sub>(8)</sub>
+### 09. AI 视频与教程制作 <sub>(9)</sub>
 
 从视觉内容创作到录屏教程、远程录制和视频理解。
 
@@ -262,6 +262,7 @@
 | [Twelve Labs](https://www.navtool.cn/tool/1949.html) | 为应用接入视频搜索、理解与分析 | [访问](https://www.twelvelabs.io) |
 | [万兴喵影](https://www.navtool.cn/tool/1796.html) | 进行视频剪辑与内容制作 | [访问](https://miao.wondershare.cn) |
 | [开拍](https://www.navtool.cn/tool/1596.html) | 辅助短视频创作与内容处理 | [访问](https://www.kaipai.com) |
+| Maestro · — | 从简报制作带旁白和字幕的视频，可按原任务 ID 查回成片（需登录，按量计费） | [访问](https://studio.acedata.cloud/maestro) |
 
 [探兔上的更多同类工具 →](https://www.navtool.cn/tools/ai_video_tools) · [返回目录 ↑](#directory)
 
@@ -430,7 +431,7 @@
 <details>
 <summary><strong>英文版和中文版内容一样吗？</strong></summary>
 
-两个版本包含相同的 120 个工具、16 个分类与链接。英文版翻译了工具用途、导航和配图；探兔网站及工具介绍页目前以中文为主。
+两个版本包含相同的 121 个工具、16 个分类与链接。英文版翻译了工具用途、导航和配图；探兔网站及工具介绍页目前以中文为主。
 
 </details>
 

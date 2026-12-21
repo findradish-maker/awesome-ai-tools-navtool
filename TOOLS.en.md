@@ -2,7 +2,7 @@
 
 [简体中文](TOOLS.md) · **English**
 
-**120 tools · 16 categories · Updated 2026-10-19**
+**121 tools · 16 categories · Updated 2026-12-21**
 
 [Browse NavTool](https://www.navtool.cn/) · [README](README.en.md) · [JSON](data/tools.json)
 
@@ -160,6 +160,7 @@ Create visual content, record tutorials, or add video understanding to an applic
 | [Twelve Labs](https://www.navtool.cn/tool/1949.html) | Add video search, understanding, and analysis to applications. | [Visit](https://www.twelvelabs.io) |
 | [Wondershare Filmora](https://www.navtool.cn/tool/1796.html) | Edit videos and produce visual content. | [Visit](https://miao.wondershare.cn) |
 | [Kaipai](https://www.navtool.cn/tool/1596.html) | Get assistance creating and editing short-form videos. | [Visit](https://www.kaipai.com) |
+| Maestro (—) | Turn a brief into a narrated, captioned video and retrieve it by task ID. Sign-in and usage charges apply. | [Visit](https://studio.acedata.cloud/maestro) |
 
 [More in this category on NavTool →](https://www.navtool.cn/tools/ai_video_tools)
 
